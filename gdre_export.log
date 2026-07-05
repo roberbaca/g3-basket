@@ -1,0 +1,47 @@
+GDRE Tools v2.5.0-beta.4
+Windows 10.0.19045, NVIDIA GeForce GTX 1080 Ti, vulkan
+Opening file: C:/Users/Rony/Downloads/OBGwindowsV104/ottosbasketball.exe
+Multiple passing candidates for bytecode version 13:
+3.5.0-stable (a7aad78), 3.2.0-stable (5565f55)
+Choosing only one that matches engine version: 3.5.0-stable (a7aad78).
+Loaded 108 imported files
+Detected Engine Version: 3.6.0
+Detected Bytecode Revision: 3.5.0-stable (a7aad78)
+Verified 241 files, no errors detected!
+Extracted 241 files, no errors detected!
+
+Exporting scenes...
+*** Exporting 10 scenes took 0.39s
+
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     29
+Failed scripts:                         0
+Imported resources for export session:  108
+Successfully converted:                 107
+Lossy:                                  3
+Rewrote metadata:                       0
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     1
+-------------
+
+------
+
+Failed conversions:
+* res://hoop.gltf
+  * Errors during dependency resolution:
+  * Dependency res://material_3.material -> res://material_3.material does not exist.
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 3.6.0 to edit the project.
+
+*******************************************************************************
+

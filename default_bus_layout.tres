@@ -1,0 +1,117 @@
+[gd_resource type="AudioBusLayout" load_steps=9 format=2]
+
+[sub_resource type="AudioEffectReverb" id=1]
+resource_name = "Reverb"
+room_size = 0.45
+damping = 0.74
+spread = 0.35
+hipass = 0.7
+wet = 0.04
+
+[sub_resource type="AudioEffectAmplify" id=16]
+resource_name = "Amplify"
+volume_db = 24.0
+
+[sub_resource type="AudioEffectEQ10" id=22]
+resource_name = "EQ10"
+band_db/31_hz = -51.3
+band_db/62_hz = -27.6
+band_db/125_hz = -16.8
+band_db/250_hz = -14.4
+band_db/500_hz = -11.0
+band_db/1000_hz = -8.1
+band_db/2000_hz = -4.6
+band_db/4000_hz = 1.8
+band_db/8000_hz = -40.0
+band_db/16000_hz = -60.0
+
+[sub_resource type="AudioEffectAmplify" id=2]
+resource_name = "Amplify"
+volume_db = 4.0
+
+[sub_resource type="AudioEffectEQ10" id=5]
+resource_name = "EQ10"
+band_db/31_hz = -44.9
+band_db/62_hz = -34.7
+band_db/125_hz = -28.6
+band_db/250_hz = -22.8
+band_db/500_hz = -14.8
+band_db/1000_hz = -9.2
+band_db/2000_hz = -0.6
+band_db/4000_hz = 0.6
+band_db/8000_hz = 3.33067e-15
+
+[sub_resource type="AudioEffectEQ10" id=12]
+resource_name = "EQ10"
+band_db/31_hz = -35.7
+band_db/62_hz = -25.0
+band_db/125_hz = -17.4
+band_db/250_hz = -9.7
+band_db/500_hz = -5.6
+band_db/4000_hz = -2.0
+band_db/8000_hz = -5.6
+band_db/16000_hz = -11.2
+
+[sub_resource type="AudioEffectHighPassFilter" id=21]
+resource_name = "HighPassFilter"
+cutoff_hz = 500.0
+
+[sub_resource type="AudioEffectLowPassFilter" id=9]
+resource_name = "LowPassFilter"
+cutoff_hz = 4000.0
+resonance = 0.4
+
+[resource]
+bus/0/volume_db = 6.02
+bus/0/effect/0/effect = SubResource( 1 )
+bus/0/effect/0/enabled = true
+bus/0/effect/1/effect = SubResource( 16 )
+bus/0/effect/1/enabled = true
+bus/0/effect/2/effect = SubResource( 22 )
+bus/0/effect/2/enabled = true
+bus/1/name = "SFX"
+bus/1/solo = false
+bus/1/mute = false
+bus/1/bypass_fx = false
+bus/1/volume_db = 0.0
+bus/1/send = "Master"
+bus/2/name = "Ball"
+bus/2/solo = false
+bus/2/mute = false
+bus/2/bypass_fx = false
+bus/2/volume_db = 4.03575
+bus/2/send = "SFX"
+bus/2/effect/0/effect = SubResource( 2 )
+bus/2/effect/0/enabled = false
+bus/2/effect/1/effect = SubResource( 5 )
+bus/2/effect/1/enabled = true
+bus/3/name = "Basket"
+bus/3/solo = false
+bus/3/mute = false
+bus/3/bypass_fx = false
+bus/3/volume_db = 0.0
+bus/3/send = "SFX"
+bus/3/effect/0/effect = SubResource( 12 )
+bus/3/effect/0/enabled = false
+bus/4/name = "Voice"
+bus/4/solo = false
+bus/4/mute = false
+bus/4/bypass_fx = false
+bus/4/volume_db = -9.2092
+bus/4/send = "SFX"
+bus/4/effect/0/effect = SubResource( 21 )
+bus/4/effect/0/enabled = true
+bus/5/name = "Burst"
+bus/5/solo = false
+bus/5/mute = false
+bus/5/bypass_fx = false
+bus/5/volume_db = 0.0
+bus/5/send = "SFX"
+bus/5/effect/0/effect = SubResource( 9 )
+bus/5/effect/0/enabled = true
+bus/6/name = "Music"
+bus/6/solo = false
+bus/6/mute = false
+bus/6/bypass_fx = false
+bus/6/volume_db = 0.0
+bus/6/send = "Master"

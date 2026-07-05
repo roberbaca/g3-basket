@@ -1,0 +1,23 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/ballWall.wav-16f35d06506f3aa4d94871f20458b66a.sample"
+
+[deps]
+
+source_file="res://Audio/ballWall.wav"
+dest_files=[ "res://.import/ballWall.wav-16f35d06506f3aa4d94871f20458b66a.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

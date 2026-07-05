@@ -1,0 +1,73 @@
+[gd_scene load_steps=7 format=2]
+
+[ext_resource path="res://basketball.png" type="Texture" id=2]
+
+[sub_resource type="PhysicsMaterial" id=137]
+friction = 0.75
+bounce = 0.73
+
+[sub_resource type="GDScript" id=143]
+script/source = "extends RigidBody
+
+var spawner:Node
+
+# Called when the node enters the scene tree for the first time.
+func _ready():
+	apply_central_impulse(spawner.global_transform.basis.x * spawner.translation.x*1)
+	apply_central_impulse(spawner.global_transform.basis.z *-8.0)
+	apply_central_impulse(spawner.global_transform.basis.y * 20.0)
+	apply_torque_impulse(spawner.global_transform.basis.x * 0.4)
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+#func _process(delta):
+#	pass
+
+
+func _on_Timer_timeout():
+	queue_free()
+"
+
+[sub_resource type="SphereMesh" id=141]
+radius = 0.195
+height = 0.39
+radial_segments = 16
+rings = 8
+
+[sub_resource type="SpatialMaterial" id=142]
+render_priority = 50
+flags_transparent = true
+params_diffuse_mode = 4
+params_specular_mode = 4
+albedo_color = Color( 0.964706, 0.964706, 0.964706, 0.854902 )
+albedo_texture = ExtResource( 2 )
+metallic_specular = 0.08
+
+[sub_resource type="SphereShape" id=140]
+margin = 0.001
+radius = 0.195
+
+[node name="BallDummy" type="RigidBody"]
+collision_layer = 0
+collision_mask = 65536
+mass = 4.0
+physics_material_override = SubResource( 137 )
+contacts_reported = 5
+contact_monitor = true
+angular_damp = 0.3
+script = SubResource( 143 )
+
+[node name="MeshInstance" type="MeshInstance" parent="."]
+transform = Transform( 0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0 )
+layers = 3
+mesh = SubResource( 141 )
+material/0 = SubResource( 142 )
+
+[node name="CollisionShape" type="CollisionShape" parent="."]
+shape = SubResource( 140 )
+
+[node name="Timer" type="Timer" parent="."]
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_Timer_timeout"]

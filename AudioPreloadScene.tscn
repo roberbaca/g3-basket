@@ -1,0 +1,149 @@
+[gd_scene load_steps=21 format=2]
+
+[ext_resource path="res://Audio/buzzer.wav" type="AudioStream" id=1]
+[ext_resource path="res://Audio/grab1.wav" type="AudioStream" id=2]
+[ext_resource path="res://Audio/inflate2.wav" type="AudioStream" id=3]
+[ext_resource path="res://Audio/ballsmall1.wav" type="AudioStream" id=4]
+[ext_resource path="res://Audio/ballsmall2.wav" type="AudioStream" id=5]
+[ext_resource path="res://Audio/ballbig3.wav" type="AudioStream" id=6]
+[ext_resource path="res://Audio/ballbig2.wav" type="AudioStream" id=7]
+[ext_resource path="res://Audio/ballbig1.wav" type="AudioStream" id=8]
+[ext_resource path="res://Audio/balltiny.wav" type="AudioStream" id=9]
+[ext_resource path="res://Audio/net1.wav" type="AudioStream" id=10]
+[ext_resource path="res://Audio/net2.wav" type="AudioStream" id=11]
+[ext_resource path="res://Audio/board1.wav" type="AudioStream" id=12]
+[ext_resource path="res://Audio/pole.wav" type="AudioStream" id=13]
+[ext_resource path="res://Audio/ballWall.wav" type="AudioStream" id=14]
+[ext_resource path="res://Audio/squeak1.wav" type="AudioStream" id=15]
+[ext_resource path="res://Audio/squeak3.wav" type="AudioStream" id=16]
+[ext_resource path="res://Audio/squeak2.wav" type="AudioStream" id=17]
+[ext_resource path="res://Audio/squeak4.wav" type="AudioStream" id=18]
+[ext_resource path="res://Audio/inflate1.wav" type="AudioStream" id=19]
+[ext_resource path="res://AudioPreloadScene.gd" type="Script" id=23]
+
+[node name="Preloader" type="Spatial"]
+script = ExtResource( 23 )
+
+[node name="Buzzer" type="AudioStreamPlayer3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.156595, 0.424086, 0 )
+stream = ExtResource( 1 )
+unit_db = -80.0
+max_db = 6.0
+autoplay = true
+max_distance = 14.0
+bus = "Basket"
+
+[node name="BallBig1" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 8 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Ball"
+
+[node name="BallBig2" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 7 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Ball"
+
+[node name="BallBig3" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 6 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Ball"
+
+[node name="BallSmall1" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 4 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Ball"
+
+[node name="BallSmall2" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 5 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Ball"
+
+[node name="BallSmall3" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 5 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Ball"
+
+[node name="BallWall" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 14 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Ball"
+
+[node name="BallTiny" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 9 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Ball"
+
+[node name="Squeak1" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 15 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Ball"
+
+[node name="Squeak2" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 17 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Ball"
+
+[node name="Squeak3" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 16 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Ball"
+
+[node name="Squeak4" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 18 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Ball"
+
+[node name="Net1" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 10 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Ball"
+
+[node name="Net2" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 11 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Ball"
+
+[node name="Board1" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 12 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Basket"
+
+[node name="Pole" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 13 )
+unit_db = -80.0
+max_distance = 30.0
+bus = "Basket"
+
+[node name="Inflate1" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 19 )
+unit_db = -80.0
+max_distance = 14.0
+bus = "SFX"
+
+[node name="Inflate2" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 3 )
+unit_db = -80.0
+max_distance = 14.0
+bus = "SFX"
+
+[node name="Grab1" type="AudioStreamPlayer3D" parent="."]
+transform = Transform( 1, 0, 2.98023e-08, 3.08677e-08, -0.284451, -0.958691, -1.49012e-08, 0.958691, -0.284451, 0, -0.0877937, 0.178253 )
+stream = ExtResource( 2 )
+unit_db = -80.0
+max_distance = 14.0
+bus = "SFX"

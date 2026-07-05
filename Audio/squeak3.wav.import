@@ -1,0 +1,23 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/squeak3.wav-d1d8bba4f751a574f5b61c0a904dfc16.sample"
+
+[deps]
+
+source_file="res://Audio/squeak3.wav"
+dest_files=[ "res://.import/squeak3.wav-d1d8bba4f751a574f5b61c0a904dfc16.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

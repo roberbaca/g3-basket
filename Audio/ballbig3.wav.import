@@ -1,0 +1,23 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/ballbig3.wav-041fa50840d9b4eff002a7211244767e.sample"
+
+[deps]
+
+source_file="res://Audio/ballbig3.wav"
+dest_files=[ "res://.import/ballbig3.wav-041fa50840d9b4eff002a7211244767e.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=true
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

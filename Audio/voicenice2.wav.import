@@ -1,0 +1,23 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/voicenice2.wav-02c60571f2c8db32a779dc4373c8ccd5.sample"
+
+[deps]
+
+source_file="res://Audio/voicenice2.wav"
+dest_files=[ "res://.import/voicenice2.wav-02c60571f2c8db32a779dc4373c8ccd5.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0
